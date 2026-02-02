@@ -3,7 +3,8 @@ Digital Clock Project 🕒
       A digital clock circuit implementation designed to display Hours, Minutes, and Seconds (HH:MM:SS) using standard logic ICs. This project demonstrates the practical application of sequential logic, counters, and timing circuits without the use of a microcontroller (like Arduino), focusing purely on hardware logic design concepts.
 
 📖 Project Overview
-The main objective of this project is to simulate a real-time digital clock. The system utilizes a 555 timer to generate clock pulses (seconds) which drive a cascade of counters to track time.
+
+      The main objective of this project is to simulate a real-time digital clock. The system utilizes a 555 timer to generate clock pulses (seconds) which drive a cascade of counters to track time.
 
 
 Course: Logic Design 
@@ -12,21 +13,20 @@ Course: Logic Design
 Institution: Benha University - Faculty of Computers & Artificial Intelligence (BFCAI) 
 
 🛠️ Components Required
-The following hardware components were used to build the circuit :
 
-Timer: 1x 555 Timer IC (configured as an astable multivibrator).
-
-Counters/Decoders: 4026B ICs (Decade counter with 7-segment display output).
-
-Logic Gates: 74HC11 IC (Triple 3-input AND gate) for reset logic.
-
-Display: 6x 7-Segment Displays.
-
-Power: 9V Battery.
-
-Passive Components: Resistors, Capacitors.
-
-Prototyping: Breadboards and Jumper Wires.
+      Timer: 1x 555 Timer IC (configured as an astable multivibrator).
+      
+      Counters/Decoders: 4026B ICs (Decade counter with 7-segment display output).
+      
+      Logic Gates: 74HC11 IC (Triple 3-input AND gate) for reset logic.
+      
+      Display: 6x 7-Segment Displays.
+      
+      Power: 9V Battery.
+      
+      Passive Components: Resistors, Capacitors.
+      
+      Prototyping: Breadboards and Jumper Wires.
 
 ⚙️ How It Works
 The project operates in three main stages:
@@ -55,9 +55,9 @@ The hours counters receive their clock pulse from the minutes reset signal.
 The logic is designed to count up to 23 (or 12 depending on configuration) and reset back to 00/01 for the next day cycle.
 
 🔌 Circuit Diagram
-The schematic demonstrates the cascading connection of the 4026B ICs. The "Carry Out" (pin 5) or specific segment outputs are used via the AND gates (74HC11) to trigger the next stage or reset the current stage.
+      The schematic demonstrates the cascading connection of the 4026B ICs. The "Carry Out" (pin 5) or specific segment outputs are used via the AND gates (74HC11) to trigger the next stage or reset the current stage.
 
 👥 Authors
 
-Mostafa Salama Mahmoud 
-Ahmed Bahaa
+      Mostafa Salama Mahmoud 
+      Ahmed Bahaa
