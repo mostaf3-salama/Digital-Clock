@@ -1,4 +1,5 @@
 Digital Clock Project 🕒
+
       A digital clock circuit implementation designed to display Hours, Minutes, and Seconds (HH:MM:SS) using standard logic ICs. This project demonstrates the practical application of sequential logic, counters, and timing circuits without the use of a microcontroller (like Arduino), focusing purely on hardware logic design concepts.
 
 📖 Project Overview
